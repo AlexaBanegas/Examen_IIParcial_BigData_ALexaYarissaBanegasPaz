@@ -1,0 +1,51 @@
+Cliente,Producto,Ciudad,Categoria_Cliente,Total,PrecioUnitario,Cantidad_Compras
+Diana Romero,"Monitor 24""",Desconocida,Sin Categoría,11982.49,798.4300000000001,5
+Carlos PÃ©rez,Teclado mecÃ¡nico,Desconocida,Sin Categoría,9763.7,626.6225000000001,4
+Diana Romero,Laptop,Desconocida,Sin Categoría,9557.460000000001,854.1075000000001,4
+Jorge SÃ¡nchez,"Monitor 24""",Desconocida,Sin Categoría,9402.869999999999,1083.995,2
+LucÃ­a Torres,Laptop,Desconocida,Sin Categoría,8487.41,1379.345,2
+Diana Romero,Disco SSD 500GB,Desconocida,Sin Categoría,7790.219999999999,904.245,4
+Carlos PÃ©rez,"Monitor 24""",Desconocida,Sin Categoría,7172.18,1052.675,2
+Luis HernÃ¡ndez,Memoria USB 32GB,Desconocida,Sin Categoría,6978.05,1395.61,1
+LucÃ­a Torres,Disco SSD 500GB,Desconocida,Sin Categoría,6734.77,723.3425,4
+Diana Romero,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,6313.88,747.9900000000001,3
+Jorge SÃ¡nchez,Laptop,Desconocida,Sin Categoría,6214.66,805.2633333333333,3
+Carlos PÃ©rez,Disco SSD 500GB,Desconocida,Sin Categoría,5677.1900000000005,820.675,2
+Diana Romero,Impresora,Desconocida,Sin Categoría,5531.85,590.2233333333334,3
+Jorge SÃ¡nchez,Disco SSD 500GB,Desconocida,Sin Categoría,5460.6,769.5799999999999,2
+Pedro DÃ­az,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,5271.52,1317.88,1
+Pedro DÃ­az,Teclado mecÃ¡nico,Desconocida,Sin Categoría,5249.52,1312.38,1
+Carlos PÃ©rez,Impresora,Desconocida,Sin Categoría,4862.08,1215.52,1
+Diana Romero,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,4472.31,745.385,2
+LucÃ­a Torres,Teclado mecÃ¡nico,Desconocida,Sin Categoría,4120.639999999999,453.78333333333336,3
+Ana GÃ³mez,Teclado mecÃ¡nico,Desconocida,Sin Categoría,3917.4,652.9,2
+LucÃ­a Torres,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,3726.8900000000003,540.815,2
+Luis HernÃ¡ndez,Teclado mecÃ¡nico,Desconocida,Sin Categoría,3701.21,552.4,2
+Jorge SÃ¡nchez,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,3628.08,1209.36,1
+Pedro DÃ­az,Memoria USB 32GB,Desconocida,Sin Categoría,3477.63,1159.21,1
+Carlos PÃ©rez,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,3344.56,836.14,1
+Carlos PÃ©rez,Memoria USB 32GB,Desconocida,Sin Categoría,3303.36,1101.12,1
+LucÃ­a Torres,Memoria USB 32GB,Desconocida,Sin Categoría,2839.5,946.5,1
+Ana GÃ³mez,"Monitor 24""",Desconocida,Sin Categoría,2765.16,921.72,1
+Luis HernÃ¡ndez,Laptop,Desconocida,Sin Categoría,2660.34,221.42666666666665,3
+Ana GÃ³mez,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,2635.44,1317.72,1
+Jorge SÃ¡nchez,Impresora,Desconocida,Sin Categoría,2620.79,678.69,3
+MarÃ­a LÃ³pez,"Monitor 24""",Desconocida,Sin Categoría,2571.1800000000003,429.15,2
+Ana GÃ³mez,Memoria USB 32GB,Desconocida,Sin Categoría,2518.45,298.11,3
+MarÃ­a LÃ³pez,Memoria USB 32GB,Desconocida,Sin Categoría,2504.67,834.89,1
+LucÃ­a Torres,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,2219.77,710.245,2
+MarÃ­a LÃ³pez,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,2151.1800000000003,310.97,2
+Diana Romero,Teclado mecÃ¡nico,Desconocida,Sin Categoría,2056.19,636.295,2
+Pedro DÃ­az,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,2051.59,1025.795,2
+Carlos PÃ©rez,Laptop,Desconocida,Sin Categoría,1748.92,874.46,2
+Luis HernÃ¡ndez,Impresora,Desconocida,Sin Categoría,1587.74,793.87,2
+MarÃ­a LÃ³pez,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,1509.21,754.605,2
+Luis HernÃ¡ndez,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,1380.01,419.0833333333333,3
+Luis HernÃ¡ndez,AudÃ­fonos Bluetooth,Desconocida,Sin Categoría,1375.65,1375.65,1
+Carlos PÃ©rez,Mouse inalÃ¡mbrico,Desconocida,Sin Categoría,1350.06,457.77,2
+MarÃ­a LÃ³pez,Impresora,Desconocida,Sin Categoría,1264.83,1264.83,1
+Ana GÃ³mez,Laptop,Desconocida,Sin Categoría,1224.24,1224.24,1
+Pedro DÃ­az,"Monitor 24""",Desconocida,Sin Categoría,421.6,421.6,1
+Pedro DÃ­az,Disco SSD 500GB,Desconocida,Sin Categoría,237.72,237.72,1
+Jorge SÃ¡nchez,Memoria USB 32GB,Desconocida,Sin Categoría,140.0,70.0,1
+LucÃ­a Torres,Impresora,Desconocida,Sin Categoría,132.52,132.52,1
